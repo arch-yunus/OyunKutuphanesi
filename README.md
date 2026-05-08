@@ -98,9 +98,9 @@ Hangi yeteneğini geliştirmek istiyorsan, ona uygun "oyun kürünü" seç:
 ```text
 /OyunKutuphanesi
 ├── /Kategoriler        # Tür bazlı detaylı dökümanlar
-├── /Vaka_Analizleri     # Spesifik oyunların gelişim raporları
-├── /Gelisim_Rehberi     # "Hangi oyun, hangi yetenek?" matrisi
-├── /Psikoloji          # Oyun bağımlılığı ve dopamin yönetimi makaleleri
+├── /Vaka_Analizleri     # Spesifik oyunların gelişim raporları (Minecraft, GTA VI, Hades II eklendi)
+├── /Gelisim_Rehberi     # "Hangi oyun, hangi yetenek?" matrisi ve kariyer rehberi
+├── /Psikoloji          # Oyun bağımlılığı, dopamin yönetimi ve stratejik sabır makaleleri
 └── README.md           # Proje ana belgesi
 
 ```

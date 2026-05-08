@@ -2,80 +2,92 @@ const games = [
     {
         name: "Factorio",
         category: "analitik",
-        description: "Karma k lojistik ağlar kurma ve otomasyon mhendisli i simlasyonu.",
-        tags: ["Lojistik", "Optimizasyon", "Sistem Dncesi"]
+        description: "Karmaşık lojistik ağlar kurma ve otomasyon mühendisliği simülasyonu.",
+        tags: ["Lojistik", "Optimizasyon", "Sistem Düşüncesi"]
     },
     {
         name: "Disco Elysium",
         category: "naratif",
-        description: "Felsefi derinli i olan bir dedektiflik hikayesinde retorik ve psikoloji analizi.",
+        description: "Felsefi derinliği olan bir dedektiflik hikayesinde retorik ve psikoloji analizi.",
         tags: ["Retorik", "Psikoloji", "Sosyoloji"]
     },
     {
         name: "Civilization VII",
         category: "strateji",
-        description: "Medeniyet ynetimi arac lıyla uzun vadeli jeopolitik ve ekonomik planlama.",
+        description: "Medeniyet yönetimi aracılığıyla uzun vadeli jeopolitik ve ekonomik planlama.",
         tags: ["Diplomasi", "Ekonomi", "Makro Planlama"]
     },
     {
         name: "CS 2 / Valorant",
         category: "refleks",
-        description: "Yksek stres altında anlık karar verme ve takm ileti imi disiplini.",
-        tags: ["Stres Ynetimi", "Refleks", "leti im"]
+        description: "Yüksek stres altında anlık karar verme ve takım iletişimi disiplini.",
+        tags: ["Stres Yönetimi", "Refleks", "İletişim"]
     },
     {
         name: "Kerbal Space Program 2",
         category: "analitik",
-        description: "Uygulamalı fizik ve roket bilimi ile mhendislik becerilerini test et.",
-        tags: ["Fizik", "Hesaplama", "Mhendislik"]
+        description: "Uygulamalı fizik ve roket bilimi ile mühendislik becerilerini test et.",
+        tags: ["Fizik", "Hesaplama", "Mühendislik"]
     },
     {
         name: "Baldur's Gate 3",
         category: "naratif",
-        description: "Derin diyalog se imleri ve ekip ynetimi ile empati ve dil yetkinli i.",
-        tags: ["Dil Edinimi", "Ekip Ynetimi", "Etik"]
+        description: "Derin diyalog seçimleri ve ekip yönetimi ile empati ve dil yetkinliği.",
+        tags: ["Dil Edinimi", "Ekip Yönetimi", "Etik"]
     },
     {
         name: "Hearts of Iron IV",
         category: "strateji",
-        description: "Askeri lojistik ve kuresel siyaset ile operasyonel liderlik ynetimi.",
+        description: "Askeri lojistik ve küresel siyaset ile operasyonel liderlik yönetimi.",
         tags: ["Askeri Strateji", "Lojistik", "Siyaset"]
     },
     {
         name: "Rainbow Six Siege",
         category: "refleks",
         description: "Stratejik yıkım ve istihbarat analizi ile taktiksel derinlik.",
-        tags: ["stihbarat", "Taktik", "Farkındalık"]
+        tags: ["İstihbarat", "Taktik", "Farkındalık"]
     },
     {
         name: "TIS-100",
         category: "analitik",
-        description: "Dk seviyeli assembly programlama ile algoritmik d nce yapsı.",
+        description: "Düşük seviyeli assembly programlama ile algoritmik düşünce yapısı.",
         tags: ["Programlama", "Algoritma", "Mantık"]
     },
     {
         name: "Minecraft",
         category: "yaraticilik",
-        description: "Sonsuz bir d nyada mimari vizyon ve mant k devreleri in a et.",
-        tags: ["Mimari", "Yaraticilik", "Redstone"]
+        description: "Sonsuz bir dünyada mimari vizyon ve mantık devreleri inşa et.",
+        tags: ["Mimari", "Yaratıcılık", "Redstone"]
     },
     {
         name: "Cities: Skylines II",
         category: "yaraticilik",
-        description: "Modern ehir planlama ve karmak altyap sistemleri ynetimi.",
-        tags: ["ehircilik", "Altyap ", "Ekonomi"]
+        description: "Modern şehir planlama ve karmaşık altyapı sistemleri yönetimi.",
+        tags: ["Şehircilik", "Altyapı", "Ekonomi"]
     },
     {
         name: "Elden Ring",
         category: "refleks",
-        description: "Sab r, patern tan ma ve y ksek direnç ile zorluklar n stesinden gel.",
-        tags: ["Sab r", "Direnç", "Adaptasyon"]
+        description: "Sabır, patern tanıma ve yüksek direnç ile zorlukların üstesinden gel.",
+        tags: ["Sabır", "Direnç", "Adaptasyon"]
     },
     {
         name: "Frostpunk 2",
         category: "strateji",
-        description: "Ekstrem ko ullarda toplumsal ynetim ve etik karar verme sim lasyonu.",
-        tags: ["Kriz Ynetimi", "Etik", "Sosyoloji"]
+        description: "Ekstrem koşullarda toplumsal yönetim ve etik karar verme simülasyonu.",
+        tags: ["Kriz Yönetimi", "Etik", "Sosyoloji"]
+    },
+    {
+        name: "GTA VI",
+        category: "yaraticilik",
+        description: "Modern toplumun hiper-gerçekçi bir yansımasında sosyal simülasyon ve hiciv.",
+        tags: ["Sosyal Zeka", "Strateji", "Gözlem"]
+    },
+    {
+        name: "Hades II",
+        category: "refleks",
+        description: "İteratif öğrenme ve başarısızlıktan ders çıkarma üzerine kurulu mitolojik döngü.",
+        tags: ["Adaptasyon", "Direnç", "Öğrenme"]
     }
 ];
 
