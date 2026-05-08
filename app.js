@@ -52,6 +52,30 @@ const games = [
         category: "analitik",
         description: "Dk seviyeli assembly programlama ile algoritmik d nce yapsı.",
         tags: ["Programlama", "Algoritma", "Mantık"]
+    },
+    {
+        name: "Minecraft",
+        category: "yaraticilik",
+        description: "Sonsuz bir d nyada mimari vizyon ve mant k devreleri in a et.",
+        tags: ["Mimari", "Yaraticilik", "Redstone"]
+    },
+    {
+        name: "Cities: Skylines II",
+        category: "yaraticilik",
+        description: "Modern ehir planlama ve karmak altyap sistemleri ynetimi.",
+        tags: ["ehircilik", "Altyap ", "Ekonomi"]
+    },
+    {
+        name: "Elden Ring",
+        category: "refleks",
+        description: "Sab r, patern tan ma ve y ksek direnç ile zorluklar n stesinden gel.",
+        tags: ["Sab r", "Direnç", "Adaptasyon"]
+    },
+    {
+        name: "Frostpunk 2",
+        category: "strateji",
+        description: "Ekstrem ko ullarda toplumsal ynetim ve etik karar verme sim lasyonu.",
+        tags: ["Kriz Ynetimi", "Etik", "Sosyoloji"]
     }
 ];
 

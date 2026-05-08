@@ -1,62 +1,110 @@
-# ?? OyunKutuphanesi (GameLibrary)
 
-> **"Oyun, sadece bir e lence arac de il; strateji, sanat ve bilimin kesi ti i bir simlasyon evrenidir."**
 
-Bu depo; kuresel oyun literatrnu snflandrmak, yapmlarn bireysel geli im uzerindeki nurolojik ve profesyonel etkilerini analiz etmek ve kullanıcya en uygun "deneyim setini" sunmak amacıyla kurgulanmıtır.
+# 📚 OyunKütüphanesi (GameLibrary)
 
----
+> **"Oyun, sadece bir eğlence aracı değil; strateji, sanat ve bilimin kesiştiği bir simülasyon evrenidir."**
 
-## ?? 0. Etkile imli Dashboard (Yeni!)
-
-Projeyi daha gorsel ve etkile imli bir ekilde deneyimlemek i in modern dashboard'umuzu kullanabilirsiniz:
-?? **[Dashboard'u Goruntule (index.html)](./index.html)**
+Bu depo; küresel oyun literatürünü sınıflandırmak, yapımların bireysel gelişim üzerindeki nörolojik ve profesyonel etkilerini analiz etmek ve kullanıcıya en uygun "deneyim setini" sunmak amacıyla kurgulanmıştır.
 
 ---
 
-## ?? 1. Taksonomi: Oyun S nıfları ve Teknik Kazanımlar
+## 🛠 1. Taksonomi: Oyun Sınıfları ve Teknik Kazanımlar
 
-Oyunlar, rastgele listelenmek yerine tetikledikleri bili sel yeteneklere gore kategorize edilmi tir.
+Oyunlar, rastgele listelenmek yerine tetikledikleri bilişsel yeteneklere göre kategorize edilmiştir.
 
-*   **[Analitik ve Sistem Muhendisli i](./Kategoriler/Analitik_Sistem_Muhendisligi.md):** Factorio, KSP 2, Zachtronics.
-*   **[Jeopolitik ve Stratejik Liderlik](./Kategoriler/Jeopolitik_Stratejik_Liderlik.md):** EU IV, HoI IV, CK III.
-*   **[Naratif Derinlik ve Dil Edinimi](./Kategoriler/Naratif_Derinlik.md):** Disco Elysium, BG 3, Witcher 3.
-*   **[Operasyonel Hız ve Motor Beceriler](./Kategoriler/Operasyonel_Refleks.md):** CS 2, R6 Siege, Assetto Corsa.
+### A. Analitik ve Sistem Mühendisliği (Simulation & Logic)
+
+Bu kategorideki oyunlar, karmaşık sistemleri anlama, optimize etme ve hata ayıklama (debugging) becerilerini geliştirir.
+
+* **Factorio / Satisfactory:** Üretim hatları, lojistik optimizasyonu ve verimlilik analizi.
+* **Kerbal Space Program 2:** Uygulamalı fizik, roket bilimi ve yörünge mekaniği.
+* **Cities: Skylines II:** Kentsel planlama, makroekonomi ve altyapı yönetimi.
+* **Zachtronics Oyunları (TIS-100, Shenzhen I/O):** Doğrudan düşük seviyeli programlama ve lojistik mantık.
+
+### B. Jeopolitik ve Stratejik Liderlik (4X & Grand Strategy)
+
+Uzun vadeli planlama, diplomasi ve kriz yönetimi odaklı yapımlardır.
+
+* **Civilization VII (2026):** Medeniyet yönetimi, teknolojik ağaç takibi ve diplomasi.
+* **Europa Universalis IV / Hearts of Iron IV:** Tarih bilinci, lojistik askeri strateji ve küresel siyaset.
+* **Crusader Kings III:** İnsan psikolojisi, veraset yönetimi ve politik entrikalar.
+* **Frostpunk 2:** Zorlayıcı etik kararlar ve ekstrem koşullarda toplumsal yönetim.
+
+### C. Naratif Derinlik ve Dil Edinimi (RPG & Adventure)
+
+Empati yeteneği, bağlamsal dil öğrenimi ve hikaye anlatıcılığına odaklanır.
+
+* **Baldur’s Gate 3:** Karar-sonuç ilişkisi, ekip yönetimi ve derin İngilizce literatürü.
+* **Disco Elysium:** Felsefe, sosyoloji ve içsel diyalog mekanikleriyle retorik gelişimi.
+* **The Witcher 3: Wild Hunt:** Gri alanlarda etik karar verme ve kültürel mitoloji.
+* **Elden Ring / Shadow of the Erdtree:** Sabır, patern tanıma ve yüksek direnç (resilience).
+
+### D. Operasyonel Hız ve Motor Beceriler (Action & Esports)
+
+Anlık karar verme (split-second decision), el-göz koordinasyonu ve takım çalışması.
+
+* **Counter-Strike 2 / Valorant:** Taktiksel iletişim, stres altında odaklanma ve refleks gelişimi.
+* **Rainbow Six Siege:** Çevresel farkındalık, stratejik yıkım ve ekip disiplini.
+* **Assetto Corsa Competizione:** Saf odaklanma, teknik disiplin ve motor beceri hassasiyeti.
 
 ---
 
-## ?? 2. Vaka Analizleri (Case Studies)
+## 📊 2. Etki Analizi: Fayda ve Zarar Dengesi
 
-Spesifik yapımların nrobili sel ve profesyonel etkilerinin derinlemesine incelenmesi.
+Oyun oynamanın etkileri, profesyonel bir perspektifle şu şekilde analiz edilmiştir:
 
-*   ?? **[Factorio: Verimlilik ve Lojistik Analizi](./Vaka_Analizleri/Factorio_Verimlilik_Analizi.md)**
-*   ?? **[Disco Elysium: Retorik ve Zihinsel Diyalog](./Vaka_Analizleri/Disco_Elysium_Retorik_Gelisimi.md)**
+### ✅ Bilişsel ve Profesyonel Faydalar
+
+1. **Nöral Plastisite:** Yeni stratejiler öğrenmek beyindeki sinaptik bağlantıları güçlendirir.
+2. **Hızlı Problem Çözme:** Kısıtlı zamanda karmaşık verileri analiz etme yeteneği kazandırır.
+3. **Dil Yetkinliği:** Oyunlar, yabancı dili "maruz kalarak öğrenme" (immersion) yöntemiyle kalıcı hale getirir.
+4. **Ekip Koordinasyonu:** Çok oyunculu yapımlar, modern çalışma hayatındaki "Agile" ve "Scrum" mantığıyla benzerlik gösterir.
+
+### ⚠️ Risk Faktörleri ve Mitigasyon (Önleme)
+
+1. **Dopamin Desentizasyonu:** Sürekli ödül mekanizması, gerçek hayattaki uzun vadeli hedeflere karşı sabırsızlık yaratabilir. (*Çözüm: Pomodoro tekniği ile oyun süresini kısıtlamak.*)
+2. **Sedanter Yaşam:** Uzun süre hareketsizlik fiziksel sağlığı etkileyebilir. (*Çözüm: Ergonomik ekipman ve aktif mola kullanımı.*)
+3. **Sosyal İzolasyon:** Tek oyunculu oyunlara aşırı gömülme, gerçek dünya etkileşimini azaltabilir.
 
 ---
 
-## ?? 3. Geli im Rehberi ve Psikoloji
+## 🏆 3. 2026 Popülerlik ve Etki Listesi (Genişletilmiş)
 
-Oyunun bir geli im aracına donu mesi i in gerekli stratejik ve psikolojik altyapı.
-
-*   ?? **[Yetenek Matrisi: Hangi Oyun, Hangi Yetenek?](./Gelisim_Rehberi/Yetenek_Matrisi.md)**
-*   ?? **[Dopamin Yonetimi ve Oyun Dengesi](./Psikoloji/Dopamin_Yonetimi_ve_Oyun.md)**
-*   ?? **[Oyun ve Neural Plastisite: Bilimsel Perspektif](./Psikoloji/Oyun_ve_Neural_Plastisite.md)**
+| Oyun | Tür | Temel Odak | Popülerlik Durumu |
+| --- | --- | --- | --- |
+| **GTA VI** | Açık Dünya | Sosyal Simülasyon | 2026'nın Zirvesi |
+| **Hades II** | Roguelike | Adaptasyon Kapasitesi | Bağımsız Dev |
+| **Starfield** | Uzay RPG | Keşif ve Envanter | Sürekli Güncel |
+| **Black Myth: Wukong** | Aksiyon | Refleks ve Kültür | Küresel Fenomen |
+| **007 First Light** | Gizlilik | Taktiksel Sızma | Yeni Nesil Casusluk |
+| **Minecraft** | Sandbox | Sınırsız Yaratıcılık | Nesiller Arası Kült |
 
 ---
 
-## ?? 4. Proje Dosya Yapısı
+## 🚀 4. Kişisel Gelişim İçin Yol Haritası
+
+Hangi yeteneğini geliştirmek istiyorsan, ona uygun "oyun kürünü" seç:
+
+* **Yönetim Becerileri:** *Civilization VI + Cities: Skylines*
+* **Yazılım ve Mantık:** *TIS-100 + Factorio*
+* **Yabancı Dil (C1/C2):** *Disco Elysium + Baldur's Gate 3*
+* **Stres Yönetimi:** *Elden Ring + Sekiro: Shadows Die Twice*
+* **Ekip Liderliği:** *Dota 2 + Rainbow Six Siege*
+
+---
+
+## 📁 5. Proje Dosya Yapısı
 
 ```text
 /OyunKutuphanesi
-├── /Kategoriler        # Tur bazlı detaylı dokumanlar
-├── /Vaka_Analizleri     # Spesifik oyunların geli im raporları
+├── /Kategoriler        # Tür bazlı detaylı dökümanlar
+├── /Vaka_Analizleri     # Spesifik oyunların gelişim raporları
 ├── /Gelisim_Rehberi     # "Hangi oyun, hangi yetenek?" matrisi
-├── /Psikoloji          # Oyun ba ımlılı ı ve dopamin yonetimi makaleleri
-├── index.html          # Etkile imli Dashboard (Premium UI)
-├── styles.css          # Dashboard Stilleri
-├── app.js              # Dashboard Mantı ı
+├── /Psikoloji          # Oyun bağımlılığı ve dopamin yönetimi makaleleri
 └── README.md           # Proje ana belgesi
+
 ```
 
 ---
 
-*Bu repo, dijital oyunları birer e itim materyali olarak kabul eden vizyoner bir yakla ımla hazırlanmıtır.*
+*Bu repo, dijital oyunları birer eğitim materyali olarak kabul eden vizyoner bir yaklaşımla hazırlanmıştır.*
