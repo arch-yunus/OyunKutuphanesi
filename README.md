@@ -8,101 +8,62 @@ Bu depo; küresel oyun literatürünü sınıflandırmak, yapımların bireysel 
 
 ---
 
+## 🌐 0. Etkileşimli Dashboard (Yeni!)
+
+Projeyi daha görsel ve etkileşimli bir şekilde deneyimlemek için modern dashboard'umuzu kullanabilirsiniz:
+🚀 **[Dashboard'u Görüntüle (index.html)](./index.html)**
+
+---
+
 ## 🛠 1. Taksonomi: Oyun Sınıfları ve Teknik Kazanımlar
 
 Oyunlar, rastgele listelenmek yerine tetikledikleri bilişsel yeteneklere göre kategorize edilmiştir.
 
-### A. Analitik ve Sistem Mühendisliği (Simulation & Logic)
-
-Bu kategorideki oyunlar, karmaşık sistemleri anlama, optimize etme ve hata ayıklama (debugging) becerilerini geliştirir.
-
-* **Factorio / Satisfactory:** Üretim hatları, lojistik optimizasyonu ve verimlilik analizi.
-* **Kerbal Space Program 2:** Uygulamalı fizik, roket bilimi ve yörünge mekaniği.
-* **Cities: Skylines II:** Kentsel planlama, makroekonomi ve altyapı yönetimi.
-* **Zachtronics Oyunları (TIS-100, Shenzhen I/O):** Doğrudan düşük seviyeli programlama ve lojistik mantık.
-
-### B. Jeopolitik ve Stratejik Liderlik (4X & Grand Strategy)
-
-Uzun vadeli planlama, diplomasi ve kriz yönetimi odaklı yapımlardır.
-
-* **Civilization VII (2026):** Medeniyet yönetimi, teknolojik ağaç takibi ve diplomasi.
-* **Europa Universalis IV / Hearts of Iron IV:** Tarih bilinci, lojistik askeri strateji ve küresel siyaset.
-* **Crusader Kings III:** İnsan psikolojisi, veraset yönetimi ve politik entrikalar.
-* **Frostpunk 2:** Zorlayıcı etik kararlar ve ekstrem koşullarda toplumsal yönetim.
-
-### C. Naratif Derinlik ve Dil Edinimi (RPG & Adventure)
-
-Empati yeteneği, bağlamsal dil öğrenimi ve hikaye anlatıcılığına odaklanır.
-
-* **Baldur’s Gate 3:** Karar-sonuç ilişkisi, ekip yönetimi ve derin İngilizce literatürü.
-* **Disco Elysium:** Felsefe, sosyoloji ve içsel diyalog mekanikleriyle retorik gelişimi.
-* **The Witcher 3: Wild Hunt:** Gri alanlarda etik karar verme ve kültürel mitoloji.
-* **Elden Ring / Shadow of the Erdtree:** Sabır, patern tanıma ve yüksek direnç (resilience).
-
-### D. Operasyonel Hız ve Motor Beceriler (Action & Esports)
-
-Anlık karar verme (split-second decision), el-göz koordinasyonu ve takım çalışması.
-
-* **Counter-Strike 2 / Valorant:** Taktiksel iletişim, stres altında odaklanma ve refleks gelişimi.
-* **Rainbow Six Siege:** Çevresel farkındalık, stratejik yıkım ve ekip disiplini.
-* **Assetto Corsa Competizione:** Saf odaklanma, teknik disiplin ve motor beceri hassasiyeti.
+*   **[Analitik ve Sistem Mühendisliği](./Kategoriler/Analitik_Sistem_Muhendisligi.md):** Factorio, KSP 2, Zachtronics.
+*   **[Jeopolitik ve Stratejik Liderlik](./Kategoriler/Jeopolitik_Stratejik_Liderlik.md):** EU IV, HoI IV, CK III, Frostpunk 2.
+*   **[Naratif Derinlik ve Dil Edinimi](./Kategoriler/Naratif_Derinlik.md):** Disco Elysium, BG 3, Witcher 3.
+*   **[Yaratıcılık ve Sandbox](./Kategoriler/Yaraticilik_ve_Sandbox.md):** Minecraft, Terraria, Cities: Skylines II.
+*   **[Operasyonel Hız ve Motor Beceriler](./Kategoriler/Operasyonel_Refleks.md):** CS 2, R6 Siege, Elden Ring.
 
 ---
 
-## 📊 2. Etki Analizi: Fayda ve Zarar Dengesi
+## 🏆 2. Vaka Analizleri (Case Studies)
 
-Oyun oynamanın etkileri, profesyonel bir perspektifle şu şekilde analiz edilmiştir:
+Spesifik yapımların nörobilişsel ve profesyonel etkilerinin derinlemesine incelenmesi.
 
-### ✅ Bilişsel ve Profesyonel Faydalar
-
-1. **Nöral Plastisite:** Yeni stratejiler öğrenmek beyindeki sinaptik bağlantıları güçlendirir.
-2. **Hızlı Problem Çözme:** Kısıtlı zamanda karmaşık verileri analiz etme yeteneği kazandırır.
-3. **Dil Yetkinliği:** Oyunlar, yabancı dili "maruz kalarak öğrenme" (immersion) yöntemiyle kalıcı hale getirir.
-4. **Ekip Koordinasyonu:** Çok oyunculu yapımlar, modern çalışma hayatındaki "Agile" ve "Scrum" mantığıyla benzerlik gösterir.
-
-### ⚠️ Risk Faktörleri ve Mitigasyon (Önleme)
-
-1. **Dopamin Desentizasyonu:** Sürekli ödül mekanizması, gerçek hayattaki uzun vadeli hedeflere karşı sabırsızlık yaratabilir. (*Çözüm: Pomodoro tekniği ile oyun süresini kısıtlamak.*)
-2. **Sedanter Yaşam:** Uzun süre hareketsizlik fiziksel sağlığı etkileyebilir. (*Çözüm: Ergonomik ekipman ve aktif mola kullanımı.*)
-3. **Sosyal İzolasyon:** Tek oyunculu oyunlara aşırı gömülme, gerçek dünya etkileşimini azaltabilir.
+*   🛠 **[Factorio: Verimlilik ve Lojistik Analizi](./Vaka_Analizleri/Factorio_Verimlilik_Analizi.md)**
+*   🎭 **[Disco Elysium: Retorik ve Zihinsel Diyalog](./Vaka_Analizleri/Disco_Elysium_Retorik_Gelisimi.md)**
+*   🤝 **[Baldur's Gate 3: Ekip Yönetimi ve Etik](./Vaka_Analizleri/Baldurs_Gate_3_Ekip_Yonetimi.md)**
+*   🏛 **[Civilization VII: Makro Stratejik Planlama](./Vaka_Analizleri/Civilization_VII_Stratejik_Planlama.md)**
+*   🛡 **[Elden Ring: Psikolojik Direnç ve Resilience](./Vaka_Analizleri/Elden_Ring_Resilience.md)**
 
 ---
 
-## 🏆 3. 2026 Popülerlik ve Etki Listesi (Genişletilmiş)
+## 🚀 3. Gelişim Rehberi ve Psikoloji
 
-| Oyun | Tür | Temel Odak | Popülerlik Durumu |
-| --- | --- | --- | --- |
-| **GTA VI** | Açık Dünya | Sosyal Simülasyon | 2026'nın Zirvesi |
-| **Hades II** | Roguelike | Adaptasyon Kapasitesi | Bağımsız Dev |
-| **Starfield** | Uzay RPG | Keşif ve Envanter | Sürekli Güncel |
-| **Black Myth: Wukong** | Aksiyon | Refleks ve Kültür | Küresel Fenomen |
-| **007 First Light** | Gizlilik | Taktiksel Sızma | Yeni Nesil Casusluk |
-| **Minecraft** | Sandbox | Sınırsız Yaratıcılık | Nesiller Arası Kült |
+Oyunun bir gelişim aracına dönüşmesi için gerekli stratejik ve psikolojik altyapı.
 
----
-
-## 🚀 4. Kişisel Gelişim İçin Yol Haritası
-
-Hangi yeteneğini geliştirmek istiyorsan, ona uygun "oyun kürünü" seç:
-
-* **Yönetim Becerileri:** *Civilization VI + Cities: Skylines*
-* **Yazılım ve Mantık:** *TIS-100 + Factorio*
-* **Yabancı Dil (C1/C2):** *Disco Elysium + Baldur's Gate 3*
-* **Stres Yönetimi:** *Elden Ring + Sekiro: Shadows Die Twice*
-* **Ekip Liderliği:** *Dota 2 + Rainbow Six Siege*
+*   📅 **[12 Haftalık Oyun Müfredatı: Zihinsel Transformasyon](./Gelisim_Rehberi/12_Haftalik_Mufredat.md)**
+*   📊 **[Yetenek Matrisi: Hangi Oyun, Hangi Yetenek?](./Gelisim_Rehberi/Yetenek_Matrisi.md)**
+*   🌊 **[Akış Hali (Flow State) ve Performans](./Psikoloji/Akis_Hali_ve_Performans.md)**
+*   🧠 **[Dopamin Yönetimi ve Oyun Dengesi](./Psikoloji/Dopamin_Yonetimi_ve_Oyun.md)**
+*   🧬 **[Oyun ve Neural Plastisite: Bilimsel Perspektif](./Psikoloji/Oyun_ve_Neural_Plastisite.md)**
 
 ---
 
-## 📁 5. Proje Dosya Yapısı
+## 📁 4. Proje Dosya Yapısı
 
 ```text
 /OyunKutuphanesi
+├── /assets             # Görsel varlıklar (Banner vb.)
 ├── /Kategoriler        # Tür bazlı detaylı dökümanlar
 ├── /Vaka_Analizleri     # Spesifik oyunların gelişim raporları
-├── /Gelisim_Rehberi     # "Hangi oyun, hangi yetenek?" matrisi
-├── /Psikoloji          # Oyun bağımlılığı ve dopamin yönetimi makaleleri
+├── /Gelisim_Rehberi     # "Hangi oyun, hangi yetenek?" matrisi ve müfredat
+├── /Psikoloji          # Oyun psikolojisi ve akış hali makaleleri
+├── index.html          # Etkileşimli Dashboard (Premium UI)
+├── styles.css          # Dashboard Stilleri
+├── app.js              # Dashboard Mantığı
 └── README.md           # Proje ana belgesi
-
 ```
 
 ---
