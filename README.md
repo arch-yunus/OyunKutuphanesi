@@ -108,3 +108,7 @@ Hangi yeteneğini geliştirmek istiyorsan, ona uygun "oyun kürünü" seç:
 ---
 
 *Bu repo, dijital oyunları birer eğitim materyali olarak kabul eden vizyoner bir yaklaşımla hazırlanmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
